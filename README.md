@@ -3,6 +3,7 @@
 This is a cybersecurity awareness project for my internship at CodeAlpha  (Task 2). The main goal of this project is to help people understand phishing attacks and learn how to identify suspicious emails, links, websites, and requests.
 
 What I Covered
+
 In this training, I covered:
 •	What phishing is
 •	Different types of phishing:
@@ -19,6 +20,7 @@ In this training, I covered:
 •	I created a video presentation about this training. Here is the link : https://drive.google.com/drive/folders/1YFUiLrJnk5HCNvEp63Lk9fRJLsBPdF4V?usp=drive_link
 
 Phishing Email Analysis
+
 One of the main parts of the project is an example of a phishing email. I broke it down and highlighted some of the warning signs, including:
 
 •	A suspicious sender address
@@ -44,12 +46,15 @@ Some of the main safety tips I included are:
 •	Report suspicious messages.
 
 Real-World Examples
+
 I also included a few real-world examples to show how phishing and social engineering have been used in actual attacks, including incidents involving Target, Google & Facebook, and Twitter.
 
 Quiz
+
 The training ends with a short quiz to test whether learners can recognize common phishing situations and choose the safest response.
 
 Project Details
+
 Project: Phishing Awareness Training
 Program: CodeAlpha Cybersecurity Internship
 Task: Task 2
